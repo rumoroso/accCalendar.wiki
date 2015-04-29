@@ -11,6 +11,7 @@
 * Add callback function (onSelectDate, onShow, onHide,...)
 * Better example webpage
 * Create tests
+* Themes
 * Merge in master branch
 
 note: the order is not according to the priority
