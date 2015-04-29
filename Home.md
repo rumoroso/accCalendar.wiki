@@ -8,7 +8,7 @@
 * Transform current content of the input in selected date in the calendar
 * Improve keyboard navigation
 * Improve translation system (add compatibility with angular-translate)
-* Add callback function (onSelectDate, onShow, onHide,...)
+* Add callback functions (onSelectDate, onShow, onHide,...)
 * Better example webpage
 * Create tests
 * Themes
