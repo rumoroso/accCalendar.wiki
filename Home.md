@@ -4,7 +4,7 @@
 * Refactor code (better controller, services,...)
 * Include a summary info in the content of the cell (tooltip?)
 * Range picker
-* Create ranges to select dates: eg. two weeks from now / next five days available / ... ?
+* Create ranges to select dates: eg. two weeks from now / next five days available / ...
 * Transform current content of the input in selected date in the calendar
 * Improve keyboard navigation
 * Improve translation system (add compatibility with angular-translate)
