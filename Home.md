@@ -1,4 +1,4 @@
-**Roadmap:**
+**ToDo**
 * Prioritize tasks
 * Show a legend with the info about dates (vacation/national holiday/etc.)
 * Refactor code (better controller, services,...)
