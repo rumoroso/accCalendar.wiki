@@ -9,7 +9,7 @@
 * Improve keyboard navigation
 * Improve translation system (add compatibility with angular-translate)
 * Add callback functions (onSelectDate, onShow, onHide,...)
-* Better example webpage
+* Better example webpage (current: [ngAccCalendar](http://rumoroso.github.io/ngAccCalendar/)
 * Create tests
 * Themes
 * Merge in master branch
