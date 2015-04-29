@@ -1,6 +1,6 @@
 **ToDo**
 * Prioritize tasks
-* Add label tag
+* <strike>Add label tag</strike>
 * Show a legend with the info about dates (vacation/national holiday/etc.)
 * Refactor code (better controller, services,...)
 * Where it is necessary, include a summary info in the content of the cell (tooltip?)
