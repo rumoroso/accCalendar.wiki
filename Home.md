@@ -12,6 +12,7 @@
 * Add callback functions (onSelectDate, onShow, onHide,...)
 * Better example webpage (current: [ngAccCalendar](http://rumoroso.github.io/ngAccCalendar/))
 * Create tests
+* Translation for opener button
 * Themes
 * Merge in master branch
 
