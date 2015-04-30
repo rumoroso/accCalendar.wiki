@@ -1,6 +1,5 @@
 **ToDo**
 * Prioritize tasks
-* <strike>Add label tag</strike>
 * Show a legend with the info about dates (vacation/national holiday/etc.)
 * Refactor code (better controller, services,...)
 * Where it is necessary, include a summary info in the content of the cell (tooltip?)
@@ -12,7 +11,8 @@
 * Add callback functions (onSelectDate, onShow, onHide,...)
 * Better example webpage (current: [ngAccCalendar](http://rumoroso.github.io/ngAccCalendar/))
 * Create tests
-* Translation for opener button
+* <strike>Translation for opener button</strike>
+* <strike>Add label tag</strike>
 * Themes
 * Merge in master branch
 
