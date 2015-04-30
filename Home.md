@@ -8,7 +8,7 @@
 * Transform current content of the input in selected date in the calendar
 * Improve keyboard navigation
 * Improve translation system (add compatibility with angular-translate)
-* Add callback functions (onSelectDate, onShow, onHide,...)
+* <strike>Add callback functions (onSelectDate, onShow, onHide,...)</strike>
 * Better example webpage (current: [ngAccCalendar](http://rumoroso.github.io/ngAccCalendar/))
 * Create tests
 * <strike>Translation for opener button</strike>
