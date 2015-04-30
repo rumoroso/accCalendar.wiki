@@ -6,7 +6,7 @@
 * Range picker
 * Create ranges to select dates: eg. two weeks from now / next five days available / ...
 * Transform current content of the input in selected date in the calendar
-* Improve keyboard navigation
+* <strike>Improve keyboard navigation</strike>
 * Improve translation system (add compatibility with angular-translate)
 * <strike>Add callback functions (onSelectDate, onShow, onHide,...)</strike>
 * Better example webpage (current: [ngAccCalendar](http://rumoroso.github.io/ngAccCalendar/))
