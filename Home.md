@@ -4,6 +4,7 @@
 * Refactor code (better controller, services,...)
 * Where it is necessary, include a summary info in the content of the cell (tooltip?)
 * Range picker
+* Attach the date object (or date in milliseconds) to the model
 * Create ranges to select dates: eg. two weeks from now / next five days available / ...
 * Transform current content of the input in selected date in the calendar
 * <strike>Improve keyboard navigation</strike>
@@ -14,6 +15,5 @@
 * <strike>Translation for opener button</strike>
 * <strike>Add label tag</strike>
 * Themes
-* Merge in master branch
 
 note: the order is not according to the priority
